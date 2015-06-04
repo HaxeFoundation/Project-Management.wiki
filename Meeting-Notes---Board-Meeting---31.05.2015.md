@@ -34,7 +34,7 @@ Here are the main points from the recent board meeting at WWX 2015. Please add y
 
 ## Other Points
 
-* make GitHub integration more prominent and easy to use to encourage contributions
+* make GitHub integration for website and docs more prominent and easy to use to encourage contributions
 * be more clear about contribution requests and what we expect in order to be able to accept PRs
 * have a road-map for the Compiler and for the Foundation
 * have some work-flow specifications
