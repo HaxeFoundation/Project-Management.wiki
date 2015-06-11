@@ -14,7 +14,6 @@ Here are the main points from the recent board meeting at WWX 2015. Please add y
 
 * switch to a 6 monthly, fixed-date release cycle
 * draw a little more attention to the nightly builds?
-* release as-is whether or not everything we "would like" is finished
 * keep outstanding things for the next release
 * keep the consistency and motivation up with more regular releases
 
@@ -43,6 +42,16 @@ Here are the main points from the recent board meeting at WWX 2015. Please add y
 * Tivo - continuing compiler support for IDE development
 * TiVo - further pursuit of Haxe-Call-In functionality
 * get more inter-project coordination (IDE, Frameworks) so as not to do the same work twice
+
+
+## Meetings
+
+What we can and will do:
+
+* We will have at leas partial quarterly team meetings and publish notes
+* Fiene will encourage everybody to have additional meetings to keep the lines of communication open. Notes on these may be shared on a case-by-case basis
+* Fiene will periodically reach out to people to get an update that can and will be shared.
+* We are thinking about publishing a weekly update or just give @skial some weekly details to be included with the roud-ups.
 
 
 
