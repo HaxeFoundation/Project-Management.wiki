@@ -44,7 +44,7 @@ Here are the main points from the recent board meeting at WWX 2015. Please add y
 * get more inter-project coordination (IDE, Frameworks) so as not to do the same work twice
 
 
-## Meetings
+## Additions Based on Comments on the Corresponding [Issue](https://github.com/HaxeFoundation/Project-Management/issues/4)
 
 What we can and will do:
 
@@ -54,4 +54,8 @@ What we can and will do:
 * We are thinking about publishing a weekly update or just give @skial some weekly details to be included with the roud-ups.
 
 
+Quoting Todd on Haxe-Call-In
 
+> Regarding haxe "call-in"...I have an action item to make public the TiVo repository with our haxe call-in thinking, use case matrix and sample code so expect to see that over the next few weeks.  We're currently collating all the raw information into a more digestable, high-level summary.
+
+> Also, we aren't wedded to the name "call-in".  The name might suck, actually, so feel free to propose alternatives.
